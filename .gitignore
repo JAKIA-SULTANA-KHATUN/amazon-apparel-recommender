@@ -1,0 +1,10 @@
+tops_fashion.json
+pickles/
+*.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.DS_Store
